@@ -1,2 +1,6 @@
 hello,its me maria a student of Btech second year CSE branch
+<<<<<<< HEAD
 The amazing Peter parker
+=======
+batman
+>>>>>>> newf
